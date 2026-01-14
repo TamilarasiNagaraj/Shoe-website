@@ -1,0 +1,91 @@
+/* CARD */
+.success-card{
+  width:520px;
+  padding:40px;
+  border:1px solid #777;
+  text-align:center;
+  box-shadow:0 4px 12px rgba(0,0,0,0.15);
+  margin-left: 400px;
+  margin-top: 30px;
+   margin-bottom: 30px;
+}
+
+/* ICON */
+.success-icon{
+  width:70px;
+  height:70px;
+  margin:0 auto 15px;
+  border-radius:50%;
+  background:#2f4f4f;
+  color:#fff;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-size:30px;
+  position:relative;
+}
+
+/* DOTS */
+.success-icon::before,
+.success-icon::after{
+  content:"";
+  position:absolute;
+  width:8px;
+  height:8px;
+  background:#2f4f4f;
+  border-radius:50%;
+  animation:pop 1.2s infinite;
+}
+
+.success-icon::before{
+  top:-15px;
+  left:50%;
+}
+
+.success-icon::after{
+  bottom:-15px;
+  left:50%;
+}
+
+@keyframes pop{
+  0%{transform:scale(0.6);opacity:0.3;}
+  50%{transform:scale(1);opacity:1;}
+  100%{transform:scale(0.6);opacity:0.3;}
+}
+
+/* TEXT */
+.success-card h2{
+  margin:15px 0 10px;
+  font-size:20px;
+}
+
+.success-card p{
+  font-size:13px;
+  color:#555;
+  margin-bottom:25px;
+  line-height:1.6;
+}
+
+/* BUTTONS */
+.success-actions{
+  display:flex;
+  justify-content:center;
+  gap:20px;
+}
+
+.btn-view{
+  padding:8px 25px;
+  border:1px solid #2f4f4f;
+  background:#fff;
+  cursor:pointer;
+  border-radius:6px;
+}
+
+.btn-track{
+  padding:8px 25px;
+  border:none;
+  background:#2f4f4f;
+  color:#fff;
+  cursor:pointer;
+  border-radius:6px;
+}

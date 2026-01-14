@@ -1,0 +1,131 @@
+  /* MAIN CART CLASS */
+    .cart1 {
+        width: 900px;
+        margin: 30px auto;
+    }
+
+    .cart1 h1 {
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    /* DELIVERY BANNER */
+    .cart-delivery {
+        border: 1px solid #7f9c9c;
+        border-radius: 15px;
+        padding: 12px;
+        text-align: center;
+        margin-bottom: 30px;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    /* CART ITEM */
+    .cart-item {
+        display: flex;
+        gap: 20px;
+        align-items: flex-start;
+        margin-bottom: 25px;
+    }
+
+    .cart-item img {
+        width: 120px;
+        border: 1px solid #ccc;
+    }
+
+    .cart-details {
+        flex: 1;
+    }
+
+    .cart-title {
+        font-size: 18px;
+        font-weight: bold;
+    }
+
+    .cart-subtitle {
+        font-size: 14px;
+        margin-bottom: 10px;
+    }
+
+    .cart-price {
+        font-size: 14px;
+        margin-bottom: 15px;
+    }
+
+    .cart-actions {
+        display: flex;
+        gap: 15px;
+        align-items: center;
+    }
+
+    .cart-actions select {
+        padding: 5px;
+        border: 1px solid #333;
+    }
+
+    .cart-remove {
+        cursor: pointer;
+        font-size: 14px;
+    }
+
+    .cart-remove:hover {
+        text-decoration: underline;
+    }
+
+    /* SUMMARY */
+    .cart-summary {
+        border-top: 1px solid #333;
+        padding-top: 15px;
+        margin-top: 20px;
+    }
+
+    .cart-summary-row {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 8px;
+        font-size: 14px;
+    }
+
+    .cart-delivery-info {
+        text-align: right;
+        font-size: 13px;
+        margin-top: 10px;
+    }
+.categorybar{
+    width: 70%;
+    margin: auto;
+    border: none;
+    border-top: 1px solid #171616;
+}
+    /* CHECKOUT */
+.cart-checkout {
+    margin-top: 30px;
+    max-width:750px;
+   margin-left:260px;
+}
+
+.checkout-secure {
+    background: #2f4f4f;
+    color: #fff;
+    text-align: center;
+    padding: 10px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.express-checkout-title {
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.express-option {
+    border: 1px solid #555;
+    padding: 10px;
+    text-align: center;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+.express-option img {
+    height: 22px;
+}

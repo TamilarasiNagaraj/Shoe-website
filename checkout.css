@@ -1,0 +1,150 @@
+/* PAGE */
+.checkout-page{
+  max-width:1200px;
+  margin:40px auto;
+}
+
+/* TITLE */
+.checkout-title{
+  text-align:center;
+  margin-bottom:20px;
+}
+
+/* LAYOUT */
+.checkout-container{
+  display:grid;
+  grid-template-columns: 35% 65%;
+  min-height:600px;
+}
+
+/* LEFT PANEL */
+.order-summary{
+  background:#2f4f4f;
+  color:#fff;
+  padding:25px;
+}
+
+.order-summary h3{
+  margin-bottom:20px;
+}
+
+/* PRODUCT */
+.summary-product{
+  display:flex;
+  gap:15px;
+  margin-bottom:20px;
+}
+
+.summary-product img{
+  width:80px;
+  height:80px;
+  border-radius:6px;
+}
+
+.summary-product p{
+  font-size:13px;
+  line-height:1.6;
+}
+
+/* PRICE */
+.summary-details{
+  font-size:13px;
+  margin-top:20px;
+}
+
+.summary-details div{
+  display:flex;
+  justify-content:space-between;
+  margin-bottom:10px;
+  border-bottom:1px solid rgba(255,255,255,0.2);
+  padding-bottom:6px;
+}
+
+/* RIGHT PANEL */
+.checkout-form{
+  padding:30px;
+}
+
+.checkout-form h3{
+  margin-bottom:10px;
+}
+
+.section-title{
+  margin:20px 0 10px;
+  font-size:14px;
+}
+
+/* FORM GRID */
+.form-grid{
+  display:grid;
+  grid-template-columns: repeat(2,1fr);
+  gap:15px;
+}
+
+.form-group{
+  display:flex;
+  flex-direction:column;
+}
+
+.form-group label{
+  font-size:12px;
+  margin-bottom:4px;
+}
+
+.form-group input{
+  padding:8px;
+  border:1px solid #ccc;
+  border-radius:4px;
+  font-size:13px;
+}
+
+/* FULL WIDTH */
+.full{
+  grid-column:1 / -1;
+}
+
+/* PAYMENT ICONS */
+.payment-icons{
+  display:flex;
+  gap:15px;
+  margin-bottom:15px;
+  font-weight:bold;
+  font-size:14px;
+}
+
+/* COD */
+.cod{
+  margin:15px 0;
+  font-size:13px;
+}
+
+/* BUTTONS */
+.checkout-actions{
+  display:flex;
+  justify-content:space-between;
+  margin-top:25px;
+}
+
+.btn-cancel{
+  padding:8px 40px;
+  border:none;
+  background:#ddd;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+.btn-order{
+  padding:8px 40px;
+  border:none;
+  background:#2f4f4f;
+  color:#fff;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  .checkout-container{
+    grid-template-columns:1fr;
+  }
+}

@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>E-Commerce Shoe Website</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="cart.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">
+        <img src="Images/IMG_20250530_190436_075.jpg" alt="Logo">
+    </div>
+
+    <div class="search-box">
+        
+        <input type="text" placeholder="Search here">
+         <i class="fa-solid fa-magnifying-glass search-icon"></i>
+    </div>
+
+    <ul class="nav-links">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="login.html">Log In</a></li>
+        <li class="cart">
+            <a href="cart.html">Cart</a>
+            <span class="badge">0</span>
+        </li>
+    </ul>
+</nav>
+<div class="site-title">
+    <div class="back"><-Back</div>
+
+    <h1>StepUp.in</h1>
+    <hr>
+</div>
+
+<div class="category-bar">
+    <ul>
+       <li class="mega-parent">
+    <a href="#" id="womenToggle" class="active-menu">Womens</a>
+
+    <div class="mega-menu" id="womenMenu">
+        <div class="mega-column">
+            <h4>New Arrivals</h4>
+            <p>View all</p>
+        </div>
+
+        <div class="mega-column">
+            <h4>Sandals</h4>
+            <p>View all</p>
+            <p>Flat</p>
+            <p>Flip Flop</p>
+            <p>Slider</p>
+            <p>Strappy</p>
+        </div>
+
+        <div class="mega-column">
+            <h4>Trainers</h4>
+            <p>View all</p>
+            <p>Chunky</p>
+            <p>Lace Up</p>
+            <p>Slip On</p>
+        </div>
+
+        <div class="mega-column">
+            <h4>Canvas</h4>
+            <p>View all</p>
+            <p>Lace Up</p>
+            <p>Slip On</p>
+        </div>
+
+        <div class="mega-column">
+            <h4>Shoes</h4>
+            <p>View all</p>
+            <p>Ballerina</p>
+            <p>Brogue</p>
+            <p>Flat</p>
+            <p>Heel</p>
+            <p>Leather</p>
+            <p>Party</p>
+            <p>School</p>
+        </div>
+
+        <div class="mega-column">
+            <h4>Safety Footwear</h4>
+            <p>View all</p>
+        </div>
+
+        <div class="mega-column">
+            <h4>Boots</h4>
+            <p>View all</p>
+            <p>Ankle</p>
+            <p>Biker</p>
+            <p>Heel</p>
+            <p>Knee</p>
+            <p>High</p>
+            <p>Lace Up</p>
+            <p>Leather</p>
+        </div>
+
+        <div class="mega-column">
+            <h4>Slippers</h4>
+            <p>View all</p>
+            <p>Easy Fasten</p>
+            <p>Full</p>
+            <p>Moccasin</p>
+            <p>Mule</p>
+            <p>Slipper Boots</p>
+        </div>
+    </div>
+</li>
+<li class="mega-parent">
+    <a href="#" id="mensToggle" class="active-menu">Mens</a>
+
+    <div class="mega-menu" id="mensMenu">
+        <div class="mega-column">
+            <h4>New Arrivals</h4>
+            <p>View all</p>
+        </div>
+
+        <div class="mega-column">
+            <h4>Sandals</h4>
+            <p>View all</p>
+            <p>Flip Flop</p>
+            <p>Mule</p>
+            <p>Slider</p>
+            <p>Sport</p>
+        </div>
+
+        <div class="mega-column">
+            <h4>Trainers</h4>
+            <p>View all</p>
+            <p>Easy</p>
+            <p>Fasten</p>
+        </div>
+
+        <div class="mega-column">
+            <h4>Canvas</h4>
+            <p>View all</p>
+            <p>Lace Up</p>
+            <p>Slip On</p>
+        </div>
+
+        <div class="mega-column">
+            <h4>Shoes</h4>
+            <p>View all</p>
+            <p>Brogue</p>
+            <p>Casual</p>
+            <p>Easy Fasten</p>
+            <p>Lace Up</p>
+            <p>Leather</p>
+            <p>Loafer</p>
+            <p>Oxford</p>
+        </div>
+
+        <div class="mega-column">
+            <h4>Safety Footwear</h4>
+            <p>View all</p>
+            <p>Boots</p>
+            <p>Shoes</p>
+            <p>Steel toe cap</p>
+            <p>Trainers</p>
+        </div>
+
+        <div class="mega-column">
+            <h4>Boots</h4>
+            <p>View all</p>
+            <p>Ankle</p>
+            <p>Chelsea</p>
+            <p>Desert</p>
+            <p>Lace up</p>
+            <p>Leather</p>
+            <p>Pull on</p>
+        </div>
+
+        <div class="mega-column">
+            <h4>Slippers</h4>
+            <p>View all</p>
+            <p>Full</p>
+            <p>Moccasin</p>
+            <p>Mule</p>
+        </div>
+    </div>
+</li>
+      <li class="mega-parent">
+   <a href="#" id="kidsToggle">Kids</a>
+<div class="mega-menu" id="kidsMenu">
+        <div class="mega-column">
+            <h4>New Arrivals</h4>
+            <p>View all</p>
+        </div>
+
+        <div class="mega-column">
+            <h4>Sandals</h4>
+            <p>View all</p>
+            <p>Flat</p>
+            <p>Flip Flop</p>
+            <p>Slider</p>
+            <p>Strappy</p>
+        </div>
+
+        <div class="mega-column">
+            <h4>Trainers</h4>
+            <p>View all</p>
+            <p>Chunky</p>
+            <p>Lace Up</p>
+            <p>Slip On</p>
+        </div>
+
+        <div class="mega-column">
+            <h4>Canvas</h4>
+            <p>View all</p>
+            <p>Lace Up</p>
+            <p>Slip On</p>
+        </div>
+
+        <div class="mega-column">
+            <h4>Shoes</h4>
+            <p>View all</p>
+            <p>Ballerina</p>
+            <p>Brogue</p>
+            <p>Flat</p>
+            <p>Heel</p>
+            <p>Leather</p>
+            <p>Party</p>
+            <p>School</p>
+        </div>
+
+        <div class="mega-column">
+            <h4>Safety Footwear</h4>
+            <p>View all</p>
+        </div>
+
+        <div class="mega-column">
+            <h4>Boots</h4>
+            <p>View all</p>
+            <p>Ankle</p>
+            <p>Biker</p>
+            <p>Heel</p>
+            <p>Knee</p>
+            <p>High</p>
+            <p>Lace Up</p>
+            <p>Leather</p>
+        </div>
+
+        <div class="mega-column">
+            <h4>Slippers</h4>
+            <p>View all</p>
+            <p>Easy Fasten</p>
+            <p>Full</p>
+            <p>Moccasin</p>
+            <p>Mule</p>
+            <p>Slipper Boots</p>
+        </div>
+    </div>
+</li>
+      <li class="mega-parent">
+    <a href="#" id="brandsToggle">Brands</a>
+        
+          <div class="mega-menu" id="brandsMenu">
+        <div class="mega-column">
+            <h4>B</h4>
+            <p>Barbie</p>
+            <p>Beckett</p>
+            <p>Bluey</p>
+
+            <h4>C</h4>
+            <p>Comfort Plus</p>
+            <p>Comfy Steps</p>
+            <p>Crocs</p>
+            <p>Cushion Walk</p>
+        </div>
+
+        <div class="mega-column">
+            <h4>D</h4>
+            <p>Disney Frozen</p>
+            <p>Disney Stitch</p>
+            <p>Divaz</p>
+            <p>Dunlop</p>
+
+            <h4>E</h4>
+            <p>EarthWorks</p>
+
+            <h4>G</h4>
+            <p>Gabbys Dollhouse</p>
+        </div>
+
+        <div class="mega-column">
+            <h4>H</h4>
+            <p>Heart</p>
+            <p>Heavenly Feet</p>
+            <p>Hobos</p>
+            <p>Hush Puppies</p>
+
+            <h4>J</h4>
+            <p>Jok & Joe</p>
+            <p>Juju</p>
+        </div>
+
+        <div class="mega-column">
+            <h4>K</h4>
+            <p>Kickers</p>
+            <p>Krush</p>
+
+            <h4>L</h4>
+            <p>Lambretta</p>
+            <p>Lilley</p>
+            <p>LoL</p>
+            <p>Lotus</p>
+            <p>Lunar</p>
+        </div>
+
+        <div class="mega-column">
+            <h4>M</h4>
+            <p>Marco</p>
+            <p>Lozzi</p>
+            <p>Marvel</p>
+            <p>Maya</p>
+            <p>Grace</p>
+
+            <h4>O</h4>
+            <p>Original Penguin</p>
+            <p>Osaga</p>
+        </div>
+
+        <div class="mega-column">
+            <h4>P</h4>
+            <p>Paw Patrol</p>
+            <p>Pokemon</p>
+
+            <h4>R</h4>
+            <p>Red Fish</p>
+            <p>Red Level</p>
+            <p>Regatta</p>
+            <p>Rieker</p>
+            <p>Rocket Dog</p>
+        </div>
+
+        <div class="mega-column">
+            <h4>S</h4>
+            <p>Skechers</p>
+            <p>Softline</p>
+            <p>Softiers</p>
+            <p>Spider-man</p>
+            <p>Stone Creek</p>
+            <p>Super Mario</p>
+        </div>
+
+        <div class="mega-column">
+            <h4>T</h4>
+            <p>Totes Isotoner</p>
+            <p>Trespass</p>
+            <p>Truffle</p>
+            <p>Trux</p>
+
+            <h4>U</h4>
+            <p>Umbro</p>
+        </div>
+
+        <div class="mega-column">
+            <h4>W</h4>
+            <p>Walkright</p>
+            <p>Wednesday</p>
+            <p>Wrangler</p>
+
+            <h4>X</h4>
+            <p>XL</p>
+        </div>
+    </div>
+        
+        
+        </li>
+      <li class="dropdown-parent">
+    <a href="#" id="offersToggle">Offers</a>
+
+    <div class="offers-dropdown" id="offersMenu">
+        <p class="offer-heading">SAVE</p>
+        <a href="#">Two pairs for thousand</a>
+        <a href="#">Clearance Outlet</a>
+        <a href="#">Boots Sale</a>
+        <a href="#">View all offers</a>
+    </div>
+</li>
+    </ul>
+    <hr>
+</div>
+
+
+<div class="cart1">
+
+    <h1>Your Cart</h1>
+
+    <div class="cart-delivery">
+        <b>Free & Fast arriving by Monday</b>
+        &nbsp; Order within 23 hours, 53 minutes, 50 seconds
+    </div>
+
+    <div class="cart-item">
+
+        <img src="Images/image (46).png" alt="Product">
+
+        <div class="cart-details">
+            <div class="cart-title">Comfy Steps</div>
+            <div class="cart-subtitle">Harlan Mens Tan Boat Shoe</div>
+            <div class="cart-price">MRP ₹ 2,799</div>
+
+            <div class="cart-actions">
+                <select>
+                    <option>Size (41)</option>
+                </select>
+
+                <select>
+                    <option>Quantity (1)</option>
+                </select>
+
+                <div class="cart-remove">Remove 🗑</div>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="cart-summary">
+        <div class="cart-summary-row">
+            <span>Summary</span>
+            <span></span>
+        </div>
+        <div class="cart-summary-row">
+            <span>Total</span>
+            <span>₹ 2,799</span>
+        </div>
+        <div class="cart-summary-row">
+            <span>Delivery</span>
+            <span>Free</span>
+        </div>
+
+        <div class="cart-delivery-info">
+            Delivery & return information 🚚
+        </div>
+    </div>
+
+</div>
+<hr class="categorybar">
+<!-- CHECKOUT SECTION -->
+<div class="cart-checkout">
+
+    <div class="checkout-secure" onclick="window.location.href='checkout.html'">
+        🔒 Checkout Securely
+    </div>
+
+    <div class="express-checkout-title">
+        Express Checkout
+    </div>
+
+    <div class="express-option">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/f/f2/Google_Pay_Logo.svg" alt="Google Pay">
+    </div>
+
+    <div class="express-option">
+        <img src="Images/image (47).png" alt="PayPal">
+    </div>
+
+    <div class="express-option">
+        <img src="Images/image (48).png" alt="Clearpay">
+    </div>
+
+    <div class="express-option">
+        <img src="Images/image (49).png" alt="Klarna">
+    </div>
+
+</div>
+
+
+
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="footer-container">
+
+        <!-- Contact Us -->
+        <div class="footer-col">
+            <h4>Contact Us</h4>
+            <p>We’d love to hear from you!</p>
+            <p>Landline : XXXXXXXXXX</p>
+            <p>WhatsApp : +91XXXXXXXXXX</p>
+            <p>Email : stepup@gmail.com</p>
+            <p>Address : 278, yyyy, yyyy</p>
+            <p>Tenkasi, Tamilnadu, India.</p>
+        </div>
+
+        <!-- Shop -->
+        <div class="footer-col">
+            <h4>Shop</h4>
+            <ul>
+                <li>New in</li>
+                <li>Women</li>
+                <li>Men</li>
+                <li>Accessories</li>
+                <li>Heels</li>
+                <li>About us</li>
+            </ul>
+        </div>
+
+        <!-- Info -->
+        <div class="footer-col">
+            <h4>Info</h4>
+            <ul>
+                <li>Search</li>
+                <li>Return & Exchange</li>
+                <li>Policy</li>
+                <li>Privacy Policy</li>
+                <li>Terms of Service</li>
+                <li>Shipping Policy</li>
+                <li>Blogs</li>
+            </ul>
+        </div>
+
+        <!-- Social Media -->
+        <div class="footer-col">
+            <h4>Social Media</h4>
+            <div class="social-icons">
+                <i class="fa-brands fa-facebook-f"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-youtube"></i>
+                <i class="fa-brands fa-x-twitter"></i>
+            </div>
+        </div>
+
+        <!-- Subscribe -->
+        <div class="footer-col subscribe">
+            <h4>Lets stay in touch !</h4>
+            <p>Sign up for exclusive offers, original stories, events and more.</p>
+
+            <label>Email id</label>
+            <input type="email" placeholder="narmatha@gmail.com">
+            <button>Subscribe</button>
+        </div>
+
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
